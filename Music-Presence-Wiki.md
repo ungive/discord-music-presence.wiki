@@ -1,1 +1,0 @@
-This wiki contains documents that explain how certain components of Music Presence operate behind the scenes.
